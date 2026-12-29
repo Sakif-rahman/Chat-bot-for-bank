@@ -1,0 +1,22 @@
+# Secrets - never commit these
+.env
+.streamlit/secrets.toml
+chat_bot.py
+
+# The assessment must not be shared publicly
+*.pdf
+
+# Python / tooling
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime output
+logs/
+.cache/
+
+# Partial development runs; the reported run is results/final.*
+evaluation/results/dev-*
+evaluation/results/smoke.*
