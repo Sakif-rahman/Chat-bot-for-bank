@@ -2,6 +2,8 @@
 
 A customer-support agent for a fictional bank. It answers in English, Bangla and Banglish, only from the bank's FAQ, checks accounts after verification, and hands over to a human when it should.
 
+**Live URL:** https://chat-bot-for-bank-hcpcjugdfch3n38vm28v2r.streamlit.app/ (username `admin`, password `admin_pass`)
+
 Python, LangGraph, FastAPI and Streamlit. Models: GPT-OSS 120B on Groq, with GPT-OSS 20B as automatic fallback.
 
 **Measured:** 34 of 38 test conversations pass every check, 0.55 s median reply, $0.00085 per conversation. Method, failures and how far to trust these numbers: [EVAL.md](EVAL.md).
